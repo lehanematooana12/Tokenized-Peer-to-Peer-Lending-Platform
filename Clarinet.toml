@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/Tokenized-Peer-to-Peer.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.credit-rating]
+path = 'contracts/credit-rating.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
